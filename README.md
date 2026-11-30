@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Annapurna Voice
 
 **Every child's plate, accounted for — by voice.**
@@ -310,3 +311,7 @@ block's PM POSHAN cell.
 
 The Wispr Flow API is integrated as an optional speech-to-text provider (`WISPR_API_KEY`, `/api/stt`, 16 kHz WAV).
 <!-- Author: add a line on how you used Wispr Flow while building (dictating prompts, notes, commits). -->
+=======
+# Annapurna-Voice
+Annapurna Voice — the school kitchen just speaks, and no child leaves hungry."
+>>>>>>> c3492adb2e74e51b2d2d87881d74706551768f46
